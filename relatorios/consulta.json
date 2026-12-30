@@ -1,0 +1,14 @@
+{
+ "escalas": 40119,
+ "parte_coberta": 0.9277141866111689,
+ "erro": 0.26533752511073994,
+ "erro_com_tudo": 0.24320596934958938,
+ "erro_regra": 0.3079843964049306,
+ "faixa": 0.8166205538522895,
+ "por_natureza": {
+  "Carga Conteinerizada": 0.2413697392336336,
+  "Carga Geral": 0.328811504089789,
+  "Granel Líquido e Gasoso": 0.2469955136240569,
+  "Granel Sólido": 0.2620958819145979
+ }
+}

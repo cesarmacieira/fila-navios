@@ -1,0 +1,21 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#a3195b"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#e6f1f6"
+textColor = "#1b2a33"
+linkColor = "#8a1249"
+borderColor = "#b9ccd6"
+showWidgetBorder = true
+baseRadius = "0px"
+buttonRadius = "0px"
+font = "Sofia Sans:https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap, sans-serif"
+headingFont = "Sofia Sans Condensed:https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap, sans-serif"
+dataframeHeaderBackgroundColor = "#e6f1f6"
+chartCategoricalColors = ["#a3195b", "#2a7da6", "#b7791f"]
